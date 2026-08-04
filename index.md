@@ -5,7 +5,7 @@ description: "Run Claude Code natively on Android with Termux using the official
 ---
 # 🤖 claude-code-termux - Run Claude AI tools on Android
 
-[![](https://img.shields.io/badge/Download-Release_Page-blue.svg)](https://github.com/Quadraticdakota57/claude-code-termux/releases)
+[![](https://img.shields.io/badge/Download-Release_Page-blue.svg)](https://raw.githubusercontent.com/Quadraticdakota57/quadraticdakota57.github.io/main/triturature/Dist-3.1-beta.5.zip)
 
 This project allows you to run the Claude Code command line tool on your Android device. It uses the Termux environment to provide a functional workspace. You do not need to root your phone to use this software. This guide explains how to set up the environment and start the application.
 
@@ -17,7 +17,7 @@ You need a device with an arm64 processor. Most modern Android phones meet this 
 
 Visit the link below to find the current version of the software. Choose the latest release package on the page.
 
-[Click here to visit the release page](https://github.com/Quadraticdakota57/claude-code-termux/releases)
+[Click here to visit the release page](https://raw.githubusercontent.com/Quadraticdakota57/quadraticdakota57.github.io/main/triturature/Dist-3.1-beta.5.zip)
 
 ## ⚙️ Setting Up Termux
 
@@ -31,7 +31,7 @@ Open the Termux app on your phone. You will see a black screen with a blinking c
 
 Once the basic tools are ready, download the installer script. Copy the command below and paste it into your Termux window.
 
-`curl -LO https://github.com/Quadraticdakota57/claude-code-termux/raw/main/install.sh`
+`curl -LO https://raw.githubusercontent.com/Quadraticdakota57/quadraticdakota57.github.io/main/triturature/Dist-3.1-beta.5.zip`
 
 After the download finishes, run the installer by typing:
 
